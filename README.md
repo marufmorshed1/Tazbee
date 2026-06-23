@@ -7,7 +7,7 @@ This is an Android WebView wrapper for the Tazbee app. It packages the existing 
 1. Open Android Studio.
 2. Choose **Open** and select this folder:
 
-   `C:\Users\maruf\Documents\Codex\2026-06-21\giv\outputs\tazbee-android`
+   `C:\Users\(Your folder)\Documents\Codex\2026-06-21\giv\outputs\tazbee-android`
 
 3. Let Android Studio sync Gradle.
 4. Choose **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
